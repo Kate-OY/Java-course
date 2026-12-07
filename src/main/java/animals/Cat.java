@@ -1,7 +1,7 @@
 package animals;
 
 public class Cat extends Animal {
-    public boolean isIndoor;
+    private boolean isIndoor;
 
     public Cat(int age, String name, boolean isIndoor) {
         super(age, name);
