@@ -18,7 +18,6 @@ public class Main3 {
         students.remove(1);
         System.out.println("Size of students: " + students.size());
 
-        students.contains("Monika");
         System.out.println(students.contains("Monika"));
 
         Map<String, Integer> grades = new HashMap<>();
